@@ -198,3 +198,28 @@ Suggestions are welcome via [hello@liveprobe.io](mailto:hello@liveprobe.io) or G
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
+
+
+## Follow LiveProbe
+
+| Platform | Profile |
+|---|---|
+| YouTube | [@liveprobeio](https://www.youtube.com/@liveprobeio) |
+| Instagram | [@liveprobe.io](https://www.instagram.com/liveprobe.io/) |
+| Threads | [@liveprobe.io](https://www.threads.net/@liveprobe.io) |
+| X | [@liveprobeio](https://x.com/liveprobeio) |
+| Pinterest | [liveprobe](https://www.pinterest.com/liveprobe/) |
+| Bluesky | [liveprobe.io](https://bsky.app/profile/liveprobe.io) |
+| Mastodon | [liveprobe@mastodon.social](https://mastodon.social/@liveprobe) |
+| DEV | [liveprobeio](https://dev.to/liveprobeio) |
+| Hashnode | [liveprobe.hashnode.dev](https://liveprobe.hashnode.dev) |
+| Medium | [liveprobe](https://medium.com/liveprobe) |
+| daily.dev | [liveprobe](https://app.daily.dev/liveprobe) |
+| Reddit | [u/liveprobe](https://www.reddit.com/user/liveprobe/) |
+| Substack | [liveprobe](https://liveprobe.substack.com) |
+| Indie Hackers | [product/liveprobe](https://www.indiehackers.com/product/liveprobe) |
+| Crunchbase | [liveprobe](https://www.crunchbase.com/organization/liveprobe) |
+| AlternativeTo | [liveprobe](https://alternativeto.net/software/liveprobe/about/) |
+| SaaSHub | [liveprobe](https://www.saashub.com/liveprobe) |
+| npm | [liveprobe](https://www.npmjs.com/org/liveprobe) |
+| GitHub | [liveprobeio](https://github.com/liveprobeio) |
